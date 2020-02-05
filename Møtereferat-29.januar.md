@@ -8,9 +8,7 @@
 * Organisert av laget i viktige roller ut ifra interesse og kompetanse
 ### Overordnet mål med applikasjonen
 * Diskutert overordnet mål med applikasjonen. Med dette mener vi krav for å spille Roborally. I tillegg har vi diskutert spesifikke krav til systemet.
+### Metodikk i teamet
 * Vi har diskutert metodikk... altså hvordan vi ønsker å jobbe med dette prosjektet sammen og hvordan ekstra møter vil bli planlagt.
-* 
-
-
-Tanker og ideer...
-Under organisering av laget har vi skrevet og grunngitt 
+### Ideer til neste møte
+* Hvert team medlem skal lære reglene til Roborally. I tillegg se over notatene for forbedringer.
