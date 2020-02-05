@@ -1,16 +1,13 @@
 # Møtereferat 29.januar
 
-Diskuter hvorfor ting
-fungerte eller ikke fungerte. Skriv opp en kort oppsummering av diskusjonen, og last opp til
-team repo-et.
-
-Fra møtet 29.januar har vi gjort følgende...
+### Fra møtet 29.januar har vi gjort følgende...
 * Satt opp teamet med Github, Slack
-* Lagets kompetanse
-* Organisering av laget
- - Vi har grunngitt viktige
-* Diskutert kompetanse for hver team medlem
-* Diskutert og gitt hoved ansvarsroller til hvert medlem
+* Diskutert lagets kompetanse
+* Organisert av laget i viktige roller ut ifra interesse og kompetanse
+* Diskutert overordnet mål med applikasjonen. Med dette mener vi krav for å spille Roborally. I tillegg har vi diskutert spesifikke krav til systemet.
+* Vi har diskutert metodikk... altså hvordan vi ønsker å jobbe med dette prosjektet sammen og hvordan ekstra møter vil bli planlagt.
+* 
+
 
 Tanker og ideer...
 Under organisering av laget har vi skrevet og grunngitt 
