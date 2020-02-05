@@ -17,4 +17,4 @@ Punkter som er skrevet om. Akseptansekrav er inkludert i hvert av punktene.
 Vi har planlagt et nytt møte. Dette er fordi vi kommer ikke helt i mål med bare dette møtet. Dette blir klokken 11:00-13:00 i biblioteket realfagsbygget.
 
 ### Kort oppsummert
-Vi har litt problemer med å få opp map i en ny fane og har tatt kontakt med TA. Vi har diskutert og vist hvor vi nå skal pushe og pulle oppdaterte filer. I tillegg skal vi oppdatere brukerkompetanse til neste møte i morgen. Bra progresjon.
+Vi har litt problemer med å få opp map i en ny fane og har tatt kontakt med TA. Fikk det til å fungere likavel! Vi har diskutert og vist hvor vi nå skal pushe og pulle oppdaterte filer. I tillegg skal vi oppdatere brukerkompetanse til neste møte i morgen. Bra progresjon.
