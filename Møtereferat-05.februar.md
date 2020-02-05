@@ -2,12 +2,11 @@
 
 Idag startet vi med å diskutere og drøfte hva vi mangler å gjøre til første innlevering. Vi kom frem til punkter og gav arbeid til hvert medlem som de da kan jobbe med.
 ### Skrive brukerhistorier: arbeider Ragnild
-Punkter som er skrevet om...
+Punkter som er skrevet om. Akseptansekrav er inkludert i hvert av punktene.
 * Vise spill brettet
 * Vise en robot
 * Bevege robot
 * avslutte spillet
-* Akseptansekrav er inkludert i hvert av punktene.
 
 ### Skrive møtereferat fra sist møte og til dette: arbeider Steffen
 ### Jobbe med Tiled programmet og implementere det inn i Intellij: arbeidere Håvard og Stian
