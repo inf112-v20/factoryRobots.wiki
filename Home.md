@@ -90,5 +90,6 @@ Lære reglene til Roborally Vi skal ha en plan for hva vi skal ha til neste møt
 * Fylle inn kompetanse
 * Skrive oppsummering
 * Arbeid med brukerhistoriene
+* Møtereferat
 
 # Deloppgave 4: kode
