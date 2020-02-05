@@ -12,7 +12,7 @@ Punkter som er skrevet om...
 ### Skrive møtereferat fra sist møte og til dette: arbeider Steffen
 ### Jobbe med Tiled programmet og implementere det inn i Intellij: arbeidere Håvard og Stian
 
-### implementert Travis CI og Codacy: arbeider Halvor
+### implementert Travis CI og Codacy in i prosjektet: arbeider Halvor
 
 
 ### Nytt møte
