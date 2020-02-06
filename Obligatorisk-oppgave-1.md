@@ -11,7 +11,7 @@ Java: ok Git erfaring: ok
 Java: Bra
 
 #### Steffen
-Går studieretning IKT(Informasjon og KommunikasjonsTeknologi). Har grei peiling på java og python, men må jobbe litt med hvordan Github systemet fungerer. I Tillegg tar Steffen opp relevant fag(INF142) angående lan funksjonen som skal taes i bruk i løpet av prosjektet.
+Går studieretning IKT(Informasjon og KommunikasjonsTeknologi). Har grei peiling på java og python, men må jobbe litt med hvordan Github systemet fungerer. I Tillegg tar Steffen opp relevant fag(INF142) angående lan funksjonen som skal tas i bruk i løpet av prosjektet.
 
 #### Håvard
 Java, python: Bra Animasjoner og lyd integrasjon Lærer om lan relevant materiale(INF142) Git erfaring: ok
