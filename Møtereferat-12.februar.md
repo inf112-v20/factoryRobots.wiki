@@ -21,3 +21,8 @@ Vi ønsker å lage et klassediagram for å gjøre gjøre videre programmering le
 (Dette bygger vi på mens vi jobber)
 
 Vi har fordelt krav til systemet til hvert medlem.
+
+## Til nestegang
+
+- Finne ut hvilke klasser vi trenger interface til. 
+- Diskutere mer om hva som er nødvendig av klasser.
