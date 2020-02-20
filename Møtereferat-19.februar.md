@@ -8,3 +8,4 @@ Disse har vi jobbet med individuelt og hjulpet hverandre litt her og der.
 
 ### Til neste møte
 Stian er hos tannlegen idag så han må oppdateres neste gruppetime. Vi må jobbe videre med Issues.
+Planlagt nytt møte i morgen(20.februar).
