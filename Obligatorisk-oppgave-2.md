@@ -16,5 +16,16 @@ Gruppemedlemer jobber med hver sin arbeidsoppgave og tilfeller der arbeidsoppgav
 ### Kommunikasjon i gruppen
 Vi mener vi har bra kommunikasjon. Vert gruppemedlem tar ansvar og gir en innsats for å fullføre sin arbeidsoppgave. Om problemer kommer opp så blir de diskutert mellom folk med relevante arbeidsoppgaver. Generelt så jobber vi med prosjektet i møter.
 
+### Retroperspektiv frem til nå
+
+### vektlegging på commit i gruppen
+
+### Referater 
+Sjekk Wiki'en for alle referatene.
+
+### Tre forbedringspunkter
+
+## Deloppgave 2: Krav
+
 
 
