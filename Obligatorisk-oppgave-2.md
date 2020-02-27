@@ -52,7 +52,7 @@ Noen av disse kravene er veldig små endringer og ikke spesifike brukerhistorier
  - Akseptansekrav: Blir stoppet av første objekt den treffer. Gir ett damagetokens og blir avfyrt etter hver fase.
 
 ### Abstrahere kart funksjonalitet
- - Brukerhistorier: Dette er et steg for å få spillet til å fungere som det skal.
+ - Arbeidsoppgave i prosessen for å implementere objektenes funksjonalitet og å ha et verktøy for å holde styr på spillets tilstand
  - Akseptansekriterier: Få funksjonalitet til elementene på kartet
  - Referanse commit: 42afc72366a50dc879a3751759031287d0da0f27
  - Referanse commit: 1e4570ddf0214eeb6c2823e8199211ce01430bfc
@@ -63,18 +63,18 @@ Noen av disse kravene er veldig små endringer og ikke spesifike brukerhistorier
  - Referanse commit: f6a73e7ae9b0dfb794c4ee4cbd6b7bbebc5ef8da
 
 ### Legge til innhold, cellestruktur og posisjon
- - Brukerhistorier: Dette er et steg for at spillet skal oppføre seg som forventet
+ - Arbeidsoppgave i prosessen for å implementere objektenes funksjonalitet
  - Akseptansekriterier: Vi har en struktur som holder alle objekt på kartet. 
  - Referanse commit: 6fcd5664d8e50ee5e19c043bf1862a0ff57ad896
 
 ### Fabrikkfunksjon for å lage objekter i kartet
- - Brukerhistorier: Dette er et steg for at spillet skal oppføre seg som forventet
+ - Arbeidsoppgave i prosessen for å implementere objektenes funksjonalitet
  - Akseptansekriterier: Ha en funksjon som leser kartet og lager objekter utifra innholdet.
  - Referanse commit: 6fcd5664d8e50ee5e19c043bf1862a0ff57ad896
  - Referanse commit: 686db56fa26dbeccf5fab93a3083cca990db2cf0
 
 ### Lage enum for å identifiere celler 
- - Brukerhistorier: Dette er et steg for at spillet skal oppføre seg som forventet
+ - Arbeidsoppgave i prosessen for å implementere objektenes funksjonalitet
  - Akseptansekriterier: Lage enum som mapper objektets navn til nummeret objektet har i tile-settet.
  - Referanse commit: 1b03cf4ece885b6b8f3a098e9bb20cd3e3c97182
 
