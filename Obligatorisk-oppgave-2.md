@@ -42,6 +42,7 @@ Noen av disse kravene er veldig små endringer og ikke spesifike brukerhistorier
 ### Impementer kortstokk
  - Brukerhistorie: For at spilleren skal kunne velge videre trekk.
  - Akseptansekriterier: Lag kortstokken, rett mengde kort av hver type og må trekke tilfeldig kort.
+ - Referanse commit: 8509bac45f97315e85536077769cad411ae6fbcc
 
 ### Iverksette powerdown
  - Brukerhistorier: For at spilleren skal få en mulighet til å ta et strategisk valg til å regenerere roboten sin.
