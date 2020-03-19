@@ -69,6 +69,14 @@ Finner du i README.md
 Finner du i .....
 
 ### Tester
+Manuelle tester ligger i ...
+
+### Utførte oppgaver
+
+### Vektleggelse i kodebasen
+//innspill, forklare bug med Stian commit/issues på git
+
+
 
 
 
