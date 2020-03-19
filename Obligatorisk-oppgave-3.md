@@ -17,10 +17,16 @@ Frem til nå har vi fått til en bra flyt når det kommer til prosjektmetodikken
 
 ### Forbedringspunkter
 //maks tre forbedringspunkter fra retroperspektivet.
+* Forbedre brukerhistorier og arbeidskrav til hvert krav 
+* Forbedre kvaliteten på UML-diagramet og kun ta med de viktigste klassene til innlevering 3.
+** //INNSPILL 
 
 ### Prioritering av oppgaver
 //Legg ved skjermdump av project board ved innlevering.
-//Hva har vi prioritert når vi har valgt issues...
+Implementert kort og interface, 
+For å utvikle flere spillfunksjoner har vi prioritert kort og kortenes funksjoner på spillbrettet til denne innleveringen. For at spillerne etterhvert skal kunne bruke kortene, er det nødvendig at funksjonaliteten er utviklet. Derfor har vi til denne innleveringen fokusert på å lage ferdig objektfunksjoner, før det senere blir tilgjengelig for spilleren. Dette er nødvendig for at vi senere skal kunne bruke funksjonaliteten på spillere. 
+//INNSPILL
+ 
 
 ### gruppedynamikk og kommunikasjon
 Gruppemedlemmer jobber individuelt med sine arbeidsoppgaver. Om gruppemedlemmer har spørsmål går involverte inn i en annen voicechat og diskuterer der.
@@ -29,12 +35,40 @@ Kommunikasjon på møter er meget bra. Vi sørger for at de som trenger arbeidsr
 
 
 # Deloppgave 2: Krav
+### hvilke krav dere har prioritert
 
+### brukerhistorie og akseptansekrav
 
+### Hovedkrav og MVP
+Vi følger fortsatt opprinnelig plan og rekkefølge for hvordan vi skal utvikle spillet. Etter å ha fått på plass minstekravene for at spillet skal fungere har vi nå satt oss nye krav og MVP for videre utvikling.
+Krav som vi ser på som MVP funksjonene ved denne innleveringen er de vi mener er viktigst for å få gjennomføre en fase. Derfor har vi lagt vekt på kort og kortfunksjonalitet, samt rundesystemet. Gi Robotens funksjonalitet på objekter på brettet.
+
+* Kortfunksjonalitet, fordi bevegelsen til roboten i en fase avhenger av kortene og dens funksjonalitet
+
+* Rundesystemet, alle spillfunksjoner blir kalt inn i rundesystemet for å utføre fasen i riktig rekkefølge
+
+* Robotens funksjonalitet, for at kort og brettobjekter fungerer på roboten i en fase
+
+### Bugs
+Vi har passet på å ikke merge brancher som inneholder bugs, samtidig hjelper det at vi har mange tester til spillfunksjonene. Derfor har vi ikke oppdaget noen feilfunksjoner i den obligatoriske oppgaven
+//INNSPILL
+
+### 
+//Ubrukte funksjoner og krav:
 
 
 # Deloppgave 3: Produktleveranse og kodekvalitet
-//Dokumenter hvordan prosjektet bygger, testes og kjøres i README
+
+### Bygge, teste og kjøre prosjekt
+Finner du i README.md
+//Legg dette inn før innlevering
+
 //Skal kunne bygges testes og kjøres på Linux, Windows og OSX
-//Lever klasse diagram(Viktigste om mange).
-//bla bla les oppgaven...
+
+### Klassediagram
+Finner du i .....
+
+### Tester
+
+
+
