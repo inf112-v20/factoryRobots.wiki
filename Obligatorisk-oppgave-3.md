@@ -37,7 +37,15 @@ Kommunikasjon på møter er meget bra. Vi sørger for at de som trenger arbeidsr
 # Deloppgave 2: Krav
 ### hvilke krav dere har prioritert
 
-### brukerhistorie og akseptansekrav
+Til denne innleveringen har vi prioritert issues som er knyttet til Milestone - Assignment 3
+Link til Milestone - Assignment 3: https://github.com/inf112-v20/factoryRobots/milestone/1?closed=1
+
+Vi har prioritert å få inn mer grafikk til spillet. Dette inkluderer kort og spillmeny, samt funksjonalitet tilhørende. I tillegg har vi prioritert å ferdigstille objektfunksjonalitet slik at vi til neste obligatoriske oppgave kan ha et komplett spill. 
+Vi arbeider også med å få ferdig rundesystemet til spillet, slik at vi kan utføre alle objektfunksjonene i bestemt rekkefølge.
+
+
+### Brukerhistorier, arbeidsoppgaver og akseptansekrav
+Vi har skrevet brukerhistorier, arbeidsoppgaver og akseptansekrav på vært enkelt issues knyttet til Assignment 3 i Milestone.
 
 ### Hovedkrav og MVP
 Vi følger fortsatt opprinnelig plan og rekkefølge for hvordan vi skal utvikle spillet. Etter å ha fått på plass minstekravene for at spillet skal fungere har vi nå satt oss nye krav og MVP for videre utvikling.
