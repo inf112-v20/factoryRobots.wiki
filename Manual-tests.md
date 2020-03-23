@@ -18,6 +18,8 @@ How: Run the application using Main(
  - Expect: When we start the game, the priority number on all action-cards is random.
  - Actual: all priority numbers on action-cards was random after repeatedly restarting the game.
 
+- All tests passed
+
 ## Menu test
 
 ### Testing the menu functionality
@@ -41,3 +43,5 @@ How: Run the application using Main(
 5. Switch map arrows
  - Expect: Has no functionality yet, therefore nothing should happen.
  - Actual: Nothing happened.
+
+ - All tests passed
