@@ -6,16 +6,38 @@
 
 How: Run the application using Main(
 
-1. Expect: When card is selected it moves to player-cardbar.
-   Actual: Card is placed from left to right in player-cardbar beside each other.
+1. Selection of action-cards
+ - Expect: When card is selected, it moves to player-cardbar.
+ - Actual: Card is placed from left to right order in cardbar.
 
-2. Expect: Move card from player-cardbar to cardstock when clicked
-   Actual: When clicked, card moves from player-cardbar to cardstock
+2. Removal of action-cards
+ - Expect: Move card from player-cardbar to cardstock when clicked.
+ - Actual: Card is removed and placed at previous cardstock position.
 
-3. Expect: At the start of the game, the priority number of cards is random.
-   Actual: When running the program, a card is given a random priority number 
+3. Random action-cards priority number
+ - Expect: When we start the game, the priority number on all action-cards is random.
+ - Actual: all priority numbers on action-cards was random after repeatedly restarting the game.
 
+## Menu test
 
+### Testing the menu functionality
 
+1. Exit
+ - Expect: At all places an exit button is found, it will exit the program if clicked.
+ - Actual: Clicking the exit button made the program quit.
 
-Test for meny
+2. Return
+ - Expect: At all places a return button is found, it will return the user to the previous menu location if clicked.
+ - Actual: The user was returned to previous menu location.
+
+3. Singleplayer and multiplayer
+ - Expect: When singleplayer or multiplayer is clicked, it will bring the user to the map selection menu.
+ - Actual: The user was brought to the map selection menu.
+
+4. Sound
+ - Expect: Has no functionality yet, therefore nothing should happen.
+ - Actual: Nothing happened.
+
+5. Switch map arrows
+ - Expect: Has no functionality yet, therefore nothing should happen.
+ - Actual: Nothing happened.
