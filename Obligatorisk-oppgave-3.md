@@ -57,32 +57,29 @@ Krav som vi ser på som MVP funksjonene ved denne innleveringen er de vi mener e
 
 * Robotens funksjonalitet, for at kort og brettobjekter fungerer på roboten i en fase
 
+Det er verdt å nevne at i utviklingen har vi hatt høy fokus på å få frem roboten sin back end funksjonalitet der det i senere tid vil være mulig å vise fysisk i spillet på et senere tidspunkt. Vi har valgt å ha høy fokus på kort funksjonalitet, fordi det er viktig å få på plass dette for å kunne bruke rundesystemet effektivt. Dette har vi klart bra på en visuell måte og funksjonell måte der det vil bli tatt i bruk når rundesystemet er ferdig utvikliet.
+
 ### Bugs
 Vi har passet på å ikke merge brancher som inneholder bugs, samtidig hjelper det at vi har mange tester til spillfunksjonene. Derfor har vi ikke oppdaget noen feilfunksjoner i den obligatoriske oppgaven
 //INNSPILL
 
-### 
-//Ubrukte funksjoner og krav:
+### Ubrukte funksjoner og krav
+Frem til nå har vi hatt høy fokus på back end utvikling med unntak av menu og kort. En konsekvens av dette er at ikke alle funksjoner i klasser er tatt i bruk ennå på en visuell måte. 
 
 
 # Deloppgave 3: Produktleveranse og kodekvalitet
 
 ### Bygge, teste og kjøre prosjekt
 Finner du i README.md
-//Legg dette inn før innlevering
-
-//Skal kunne bygges testes og kjøres på Linux, Windows og OSX
 
 ### Klassediagram
-Finner du i .....
+Klassediagram representerer utvalgte metoder vi anser som viktigst for å presentere spillet. Det finner du i Deliverables/UML.
 
 ### Tester
-Manuelle tester ligger i ...
-
-### Utførte oppgaver
+Manuelle tester ligger i Deliverables/ManualTests.md //kanskje et annet navn
 
 ### Vektleggelse i kodebasen
-//innspill, forklare bug med Stian commit/issues på git
+Det er verdt å nevne at noen gruppemedlemmer har større issues som vil ta lenger tid. I tillegg har vi fremdeles roller på teamet og derfor forskjellige ansvarsområder som ikke innebærer å commite til prosjektet. Som vi har nevnt tidligere så har en i gruppen hatt problemer med at commits som ikke ble registrert på github og kan derfor være ukorrekt antall commits som er representert. Det er verdt å nevne at vi i starten av prosjektet assignet likt antall issues til hvert gruppemedlem og på grunn av størrelse på issues vil folk bli ferdig på forksjellige tidspunkt. Derfor er det blitt omfordeling av issues etter behov.
 
 
 
