@@ -4,7 +4,7 @@
 
 ### Testing the card functionality
 
-How: Run the application using Main(
+How: Run the application running Main class. Proceed by clicking on either singleplayer or multiplayer, then click select to start the game. You can now click on cards to do the tests.
 
 1. Selection of action-cards
  - Expect: When card is selected, it moves to player-cardbar.
@@ -23,6 +23,8 @@ All tests passed
 ## Menu test
 
 ### Testing the menu functionality
+
+How: Run the application running Main class. A menu page has popped up and you can now do the tests.
 
 1. Exit
  - Expect: At all places an exit button is found, it will exit the program if clicked.
