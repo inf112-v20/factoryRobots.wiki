@@ -23,7 +23,7 @@ Frem til nå har vi fått til en bra flyt når det kommer til prosjektmetodikken
 
 Implementert kort og interface, 
 For å utvikle flere spillfunksjoner har vi prioritert kort og kortenes funksjoner på spillbrettet til denne innleveringen. For at spillerne etterhvert skal kunne bruke kortene, er det nødvendig at funksjonaliteten er utviklet. Derfor har vi til denne innleveringen fokusert på å lage ferdig objektfunksjoner, før det senere blir tilgjengelig for spilleren. Dette er nødvendig for at vi senere skal kunne bruke funksjonaliteten på spillere. 
-//INNSPILL
+
  
 
 ### Gruppedynamikk og kommunikasjon
@@ -52,7 +52,6 @@ Under beskrives alle issues med brukerhistorie, akseptansekrav og arbeidsoppgave
 Jeg ønsker at roboter skal kunne dø, slik at jeg eller andre spillere kan eliminere motspillere.
 
 -Akseptansekrav:
-
 Robot dør og går ut av spillet etter å ha mistet 3 liv ("respawner" ikke)
 Hvis robot mottar 9 damage tokens mister den et liv
 Når roboten mister et liv, "respawner" den på forrige checkpoint
@@ -215,7 +214,7 @@ Gitt at spilleren er på riktig flagg, vil roboten sitt checkpoint bli oppdatert
 -Arbeidsoppgaver:
 * Når robot kommer på rett flagg (riktig rekkefølge) blir dette registrert
 
-####Lage grafikk for programkort
+#### Lage grafikk for programkort
 -Brukerhistorie:
 Spiller ønsker å se programkort for å spille Robo Rally.
 
@@ -298,6 +297,8 @@ Gitt at robot står på et tannhjul, skal roboten rotere i retningen bestemt på
 -Arbeidsoppgaver:
 * Inneholde nødvendige felt
 * Inneholde nødvendige metoder
+
+
 ### Hovedkrav og MVP
 Vi følger fortsatt opprinnelig plan og rekkefølge for hvordan vi skal utvikle spillet. Etter å ha fått på plass minstekravene for at spillet skal fungere har vi nå satt oss nye krav og MVP for videre utvikling.
 Krav som vi ser på som MVP funksjonene ved denne innleveringen er de vi mener er viktigst for å få gjennomføre en fase. Derfor har vi lagt vekt på kort og kortfunksjonalitet, samt rundesystemet. Gi Robotens funksjonalitet på objekter på brettet.
@@ -326,7 +327,7 @@ Finner du i README.md
 Klassediagram representerer utvalgte metoder vi anser som viktigst for å presentere spillet. Det finner du i Deliverables/UML.
 
 ### Tester
-Manuelle tester ligger i Deliverables/ManualTests.md //kanskje et annet navn
+Manuelle tester ligger i Deliverables/ManualTests.md
 
 ### Vektleggelse i kodebasen
 Det er verdt å nevne at noen gruppemedlemmer har større issues som vil ta lenger tid. I tillegg har vi fremdeles roller på teamet og derfor forskjellige ansvarsområder som ikke innebærer å commite til prosjektet i like stor grad. Som vi har nevnt tidligere så har en i gruppen hatt problemer med at commits som ikke ble registrert på github og kan derfor være ukorrekt antall commits som er representert. Det er verdt å nevne at vi i starten av prosjektet assignet likt antall issues til hvert gruppemedlem og på grunn av størrelse på issues vil folk bli ferdig på forksjellige tidspunkt. Derfor er det blitt omfordeling av issues etter behov.
