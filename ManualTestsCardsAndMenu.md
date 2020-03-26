@@ -1,4 +1,4 @@
-# Manual tests
+# Manual tests for cards and menu
 
 ## Card test
 
