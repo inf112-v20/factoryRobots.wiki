@@ -171,8 +171,9 @@ Vi prøver fortsatt å ikke merge brancher som inneholder bugs. I tillegg til ma
 Finner du i README.md. Legg merke til at du trenger et ekstra argument om du kjører Mac OS. 
 
 ## Klassediagram
-Klassediagram representerer klasser vi for å presentere spillet. Det finner du i Deliverables/UML/assignment4UML.png
+Klassediagram representerer klasser vi har for i prosjektet vårt. Filen heter Assignment4UML og ligger i Deliverables/UML/assignment4UML.png
 
 ## Tester
-Manuelle tester ligger i Deliverables/ManualTests2.md.
+Testene for manuelle tester heter ManualTests2
+Den ligger i Deliverables/ManualTests2.md.
 
