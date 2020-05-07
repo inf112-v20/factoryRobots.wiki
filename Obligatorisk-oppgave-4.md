@@ -177,3 +177,6 @@ Klassediagram representerer klasser vi har for i prosjektet vårt. Filen heter A
 Testene for manuelle tester heter ManualTests2
 Den ligger i Deliverables/ManualTests2.md.
 
+## Vektleggelse i kodebasen
+Det er verdt å nevne at noen gruppemedlemmer har større issues som vil ta lenger tid. I tillegg har vi fremdeles roller på teamet og derfor forskjellige ansvarsområder som ikke innebærer å commite til prosjektet i like stor grad. Ettersom dette er siste innlevering er det flere arbeidsoppgaver som ikke er kode relatert som utgjør alt som skal gjøres. Derfor er det ikke slik at ikke alle har like mange commits.
+
