@@ -56,7 +56,7 @@ Finner du i README.md. Legg merke til at du trenger et ekstra argument om du kj√
 Klassediagram representerer utvalgte metoder vi anser som viktigst for √• presentere spillet. Det finner du i Deliverables/UML. LEGG DET TIL
 
 ## Tester
-Legge til plassering av manuelle tester
+Manuelle tester ligger i Deliverables/ManualTests2.md
 
 
 
