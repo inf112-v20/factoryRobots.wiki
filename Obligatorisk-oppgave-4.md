@@ -30,7 +30,126 @@ Her handler det hovedsakelig om krav og prioriteringer som gjør at vi skal får
 ## Brukerhistorier, arbeidsoppgaver og akseptansekrav
 Vi har skrevet brukerhistorier, arbeidsoppgaver og akseptansekrav på vært enkelt issues knyttet til Assignment 4 i Milestone. Under beskrives alle issues med brukerhistorie, akseptansekrav og arbeidsoppgaver for Assignment 4.
 
-LEGGE INN ISSUENE HER
+Vi har fokusert på å legge inn brukerhistorier, akseptansekrav og arbeidskrav til issues knyttet til assignment 4, og derfor ikke lagt ved de vi har beskrevet tidligere. 
+
+## Iverksette powerdown
+
+### Brukerhistorie: 
+Spiller skal kunna ta et taktisk valg om å gå inn i powerdown, for så å gå inn i powerdown runden etter. 
+
+### Akseptansekrav:
+Robot blir satt i powerdown om spilleren runden før annonserte powerdown. Da skal alle damagetokens bli kastet og roboten blir ikke tildelt kort.  
+
+### Arbeidsoppgaver: 
+* Må hver runde se hvem som runden før annonserte powerdown 
+* Om de runden før annonserte powerdown, blir de satt i powerdown og ikke tildelt kort 
+* Om de runden før annonserte powerdown, blir alle damage tokens kastet
+
+## Lage flere alternativ til spillbrett
+
+### Brukerhistorie: 
+Spilleren skal selv få mulighet til å velge hvilket brett som skal bli spilt på.
+
+### Akseptansekrav: 
+Spilleren skal før spillet begynner ha muligheten til å gå gjennom og velge hvilket brett som skal bli spilt.
+
+### Arbeidsoppgaver:
+* Lage nye brett
+* Legg til meny for å kunne velge hvilket brett som skal brukes.
+
+## Timer ved programmering
+
+### Brukerhistorie: 
+Spillet skal følge reglene til Roborally. 
+
+### Akseptansekrav:
+Når spilleren sin robot er den siste som ikke har godkjendt programmeringen sin, så vil det vere en timer som teller ned fra 30 sek. Om denne timeren går helt ned før siste spiller godkjenner programmering så blir tilfeldige kort valgt fra spillerens kortstokk.
+
+### Arbeidsoppgaver:
+* Etter at nest siste robot har lagt ned alle kort, begynner nedtelling 
+* Nedtelling varer i 30 sek
+* Blir valgt tilfeldige kort om siste robot ikkje blir ferdigprogrammerte i tide
+
+## Godkjenne programmering
+
+### Brukerhistorie: 
+Spiller vil kunne godkjenne programmering for å signalisere når programmering er ferdig, dette er også nødvendig for at timer skal virke som planlagt.
+
+### Akseptansekrav: 
+Når en spiller er ferdig å programmere sin robot skal han kunne låse sine kort klare for runden. Etter dette er det ikke mulig å endre på kortene. 
+
+### Arbeidsoppgaver: 
+* Spiller må kunne annonsere når han er ferdig å programmere 
+* Etter programmeringen er godkjent blir kortene låst
+
+## Mulig å vinne spillet
+
+### Brukerhistorie:
+Spiller vil kunne spille ferdig spillet og at en vinner er kåret.
+
+### Akseptansekrav:
+Når en spiller har besøkt alle flag på brettet i riktig rekkefølge er spillet ferdig og spilleren har vunnet.
+
+### Arbeidsoppgaver:
+* Må holde styr på alle flaggene på brettet og flaggene roboten har besøkt
+* Når roboten har besøkt alle flaggene i riktig rekkefølge blir dette registrert som at roboten har vunnet.
+
+## Healthlights
+
+### Brukerhistorie:   
+Spilleren ønsker å ha kontroll på hvor mange liv han har igjen. 
+
+### Akseptansekrav: 
+Hver gang robot får 9 damagetokens, lander på et hull, eller går ut av brettet vil dette bli registrert og vises på grafikken for healtlight.
+
+### Arbeidsoppgaver: 
+* Lage grafikk som viser tre lys.
+* Ha to tilfeller for lyset (Grønt/rødt) 
+* Tilfellet skifter når robot mister et liv.
+
+## Funksjonalitet for spawnpoints/checkpoints:
+
+### Brukerhistorie: 
+Robot skal restarte på rett sted på brettet når roboten går på et hull, ut av brettet eller mister et liv.
+
+### Akseptansekrav: 
+Roboten sitt spawnpoint skal bli oppdatert hver gang roboten går på eit flagg, eller en repairstation.
+
+### Arbeidsoppgaver: 
+* Initiell spawnpoint blir lagd basert på kartet objectfactory får som input
+* Map må hente disse når robotene skal lages
+* Spawnpoint blir oppdatert hver gang roboten lander på et flag eller en repairstation
+* Når roboten mister et liv, lander på hull eller går ut av brettet blir roboten oppdatert til den oppdaterte spawnpoint posisjonen
+
+## LAN-funksjonalitet:
+
+### Brukerhistorie: 
+Jeg ønsker å kunne koble meg til eller hoste en server slik at jeg kan spille RoboRally sammen med vennene mine som sitter på andre datamaskiner  
+
+### Akseptansekrav:
+Bruker skal enkelt kunne sette opp server
+Andre spillere skal enkelt kunne slutte seg til serveren
+Spillet er synkronisert over alle maskinene
+
+### Arbeidsoppgaver: 
+* Lage serverklasse med nødvendige felt og metoder
+* Lage klientklasse med nødvendige felt og metoder
+* Utarbeide en protokol for kommunikasjon mellom server og klient
+* Avgjøre hvordan arbeidsoppgaver skal fordeles mellom server og klient
+
+## Lyd
+
+### Brukerhistorie: 
+Spiller vil ha rå bakgrunnsmusikk og artige lydeffekter, mens han spiller.
+
+### Akseptansekrav: 
+Når spiller går inn i begynner programmer, kommer det bakgrunnsmusikk, denne kan mutes om ønskelig. Det kommer også lydeffekter når ting  blir trigget i spillet.    
+
+### Arbeidsoppgaver: 
+* Lage klasser for lyd. 
+* Finne lydeffektene for forskjellige gamefunctions og soundtrack for meny og ingame. 
+* Legge inn knapp for å kunne mute både i meny og in game.
+   
 
 ## Hovedkrav og MVP
 Den opprinnelige planen for hvordan vi ønsker å utvikle og ferdigstille spillet fortsetter som tidligere avtalt.
@@ -56,9 +175,4 @@ Finner du i README.md. Legg merke til at du trenger et ekstra argument om du kj�
 Klassediagram representerer utvalgte metoder vi anser som viktigst for å presentere spillet. Det finner du i Deliverables/UML. LEGG DET TIL
 
 ## Tester
-Manuelle tester ligger i Deliverables/ManualTests2.md
-
-
-
-
-
+Legge til plassering av manuelle tester
