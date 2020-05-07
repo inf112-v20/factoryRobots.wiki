@@ -13,8 +13,7 @@ Etter nedstengingen fant vi oss en hverdag som fungerte godt for utviklingen og 
 Som vi tidligere har vært inne på, har forbedringspotensialene for oss hovedsakelig vært det individuelle arbeidet som ble gjort mellom møtene, samt hvor ofte vi organiserte møter. Dette har som sagt utviklet seg positivt i takt med frister som nærmer seg, men ikke minst en mer fleksibel hverdag som gjør at hyppigheten på møtene og fremgangen har blitt mye bedre. Sett tilbake til start, har vi hatt godt utbytte av milestones, fordi det har tillatt oss å organisere hva vi ønsker å få gjort til neste innlevering, fordele hva vi forventer at hver av oss skal gjøre både mellom hvert møte og gjennom milestonen. Derfor har vi opprettholdt et godt overblikk og kontroll på hvordan prosjektet tar form. Likevel har vi sett at mange flere issues oppstår underveis som vi jobber, så vi har også måtte tilpasse oss underveis. 
 
 ## Project board
-
-LEGGE INN BILDE AV PROJECTBOARD TATT 03.05.20 HER - Stian
+Dette er linken til et bilde av projectboard: https://scontent.xx.fbcdn.net/v/t1.15752-0/p280x280/96427397_238870280524151_1595107246931443712_n.png?_nc_cat=101&_nc_sid=b96e70&_nc_ohc=czw9tp_w5TEAX9xTUux&_nc_ad=z-m&_nc_cid=0&_nc_zor=9&_nc_ht=scontent.xx&oh=8c9d66a70b1e0b38c9c6eed7db0b1240&oe=5EDB6A2E
 
 ## Gruppedynamikk og kommunikasjon
 Vi har tidligere i oppgaven gitt uttrykk for hvordan nedstengigen påvirket oss. I korte trekk handler det om at vi har fått til flere møter, bedre arbeidsflyt og en god kommunikasjon hovedsakelig gjennom Discord. Etterhvert som teamet har lært hverandre bedre å kjenne, har det bidratt til at vi bedre kjenner hverandre styrker, at vi derfor vet hvem vi skal spørre om hva og hvem som kan ta hvilke oppgaver.
